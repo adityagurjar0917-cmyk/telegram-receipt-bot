@@ -1,0 +1,105 @@
+🧾 *Receipt Summary*
+👤 User: NottArrogant
+📅 Time: 2025-09-05 18:20:18
+📦 Files: 1
+💸 Rate: ₹5.0
+👥 Members: 2
+🔻 Deduction: ₹0.0
+------------------
+✅ *Total Amount*: ₹10.00
+🧑‍💼 Verified by: @NottArrogant
+
+🧾 *Receipt Summary*
+👤 User: Wsagentd
+📅 Time: 2025-09-05 18:24:21
+📦 Files: 10
+💸 Rate: ₹5.0
+👥 Members: 35
+🔻 Deduction: ₹0.0
+------------------
+✅ *Total Amount*: ₹175.00
+🧑‍💼 Verified by: @NottArrogant
+
+🧾 *Receipt Summary*
+👤 User: RUek0
+📅 Time: 2025-09-05 18:26:58
+📦 Files: 3
+💸 Rate: ₹3.5
+👥 Members: 500
+🔻 Deduction: ₹8.0
+------------------
+✅ *Total Amount*: ₹1742.00
+🧑‍💼 Verified by: @NottArrogant
+
+🧾 *Receipt Summary*
+👤 User: Wsagentd
+📅 Time: 2025-09-05 18:38:38
+📦 Files: 10
+💸 Rate: ₹5.0
+👥 Members: 50
+🔻 Deduction: ₹20.0
+------------------
+✅ *Total Amount*: ₹230.00
+🧑‍💼 Verified by: @NottArrogant
+
+🧾 *Receipt Summary*
+👤 User ID: USR16912
+📅 Time: 2025-09-05 19:28:25
+📦 Files: 70
+💸 Rate: ₹2.0
+👥 Members: 35
+🔻 Deduction: ₹0.0
+------------------
+✅ *Total Amount*: ₹70.00
+🧑‍💼 Verified by: @NottArrogant
+
+🧾 *Receipt Summary*
+👤 User ID: USR81444
+📅 Time: 2025-09-05 19:50:59
+📦 Files: 2
+💸 Rate: ₹2.0
+👥 Members: 30
+🔻 Deduction: ₹2.0
+------------------
+✅ *Total Amount*: ₹58.00
+🧑‍💼 Verified by: @NottArrogant
+
+🧾 *Receipt Summary*
+👤 User ID: USR46906
+📅 Time: 2025-09-05 19:53:26
+📦 Files: 2
+💸 Rate per member: ₹2.0
+👥 Members per file: 30
+🔻 Deduction per file: ₹2.0
+------------------
+💰 Gross: ₹120.00
+➖ Deduction: ₹4.00
+✅ *Total Amount*: ₹116.00
+🧑‍💼 Verified by: @NottArrogant
+
+🧾 *Receipt Summary*
+👤 User ID: USR82960
+📅 Time: 2025-09-05 19:55:43
+📦 Files: 583
+💸 Rate per member: ₹5.0
+👥 Members per file: 47292
+🔻 Deduction per file: ₹0.0
+------------------
+💰 Gross: ₹137856180.00
+➖ Deduction: ₹0.00
+✅ *Total Amount*: ₹137856180.00
+🧑‍💼 Verified by: @NottArrogant
+
+🧾 *Receipt Summary*
+👤 User ID: USR68679
+📅 Time: 2025-09-05 21:05:38
+📦 Files: 7
+💸 Rate per member: ₹4.0
+👥 Members per file: 20
+🔻 Deduction per file: ₹0.0
+------------------
+💰 Gross: ₹560.00
+➖ Deduction: ₹0.00
+✅ *Total Amount*: ₹560.00
+🧑‍💼 Verified by: @NottArrogant
+
